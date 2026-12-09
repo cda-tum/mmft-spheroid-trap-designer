@@ -73,11 +73,40 @@ Run the stationary study to simulate the fluid flow.
 #### Transient model
 First run the stationary study to initialize and then the transient study to simulate the spheroid's trajectory.
 
+## How to Cite
+
+In case you are using our tool in your work, we would be thankful if you referred to it by citing the following [publication](https://www.nature.com/articles/s42003-026-11195-8):
+
+```bibtex
+@article{emmerich_open-source_2026,
+	title = {An open-source design automation tool for microfluidic spheroid traps},
+    author = {Emmerich, Maria and Kaal, Joris and Menzani, Bianca and Pham, Pascale and Bottausci, Frédéric and Gherbi, Ishaq and Tubbs, Emily and Navarro, Fabrice P. and Wille, Robert},
+	volume = {9},
+	issn = {2399-3642},
+	url = {https://www.nature.com/articles/s42003-026-11195-8},
+	doi = {10.1038/s42003-026-11195-8},
+	journal = {Communications Biology},
+	year = {2026},
+	pages = {1664},
+}
+```
+
+This tool is part of the Munich Microfluidics Toolkit (MMFT), described in the following [publication](https://www.cda.cit.tum.de/files/eda/2025_iccad_munich_microfluidics_toolkit.pdf):
+```bibtex
+@INPROCEEDINGS{iccad_2025_mmft,
+    AUTHOR        = {R. Wille and P. Ebner and M. Emmerich and M. Takken},
+    TITLE         = {{The Munich Microfluidics Toolkit: Design Automation and Simulation Tools for Microfluidic Devices}},
+    BOOKTITLE     = {International Conference on Computer Aided Design (ICCAD)},
+    YEAR          = {2025},
+    ADDENDUM      = {An overview of the toolkit is available at \url{https://www.cda.cit.tum.de/research/microfluidics/mmft/}}
+} 
+```
+
 ## References
 
 [[1]](https://doi.org/10.1038/s41467-024-45710-4) Quintard, C., Tubbs, E., Jonsson, G. et al. A microfluidic platform integrating functional vascularized organoids-on-chip. Nat Commun 15, 1452 (2024).
 
-**Developed in collaboration between:**
+## Developed in collaboration between:
 
 
 <p align="center">
